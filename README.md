@@ -57,7 +57,7 @@ Every `INSERT`, `UPDATE` and `DELETE` on a tracked table writes one row to `audi
 
 The full **Supabase Postgres Audit Log Kit** adds diff views, single-row restore, retention governance, tamper-resistance depth, the admin UI, and actor context for background jobs.
 
-> **Presale — $29 (launch price, then $39):** [Gumroad presale link — coming soon, will be added once the listing is live]
+> **Presale — $29 (launch price, then $39):** [Supabase Postgres Audit Log Kit (Presale) on Gumroad](https://franklinlewis7.gumroad.com/l/audit-log-kit)
 
 ## Uninstall
 
